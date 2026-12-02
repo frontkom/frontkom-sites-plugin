@@ -26,7 +26,8 @@ account with access to a site.
 ## Tools
 
 Find sites and pages, read page content, create a page, describe an edit, open an
-authenticated preview, publish, and restore an earlier version as a new draft.
+authenticated preview, publish, take a page offline again, and restore an earlier
+version as a new draft. List, check and save the site's redirects.
 Edits keep version history and never publish on their own.
 
 ## Packaging and submission
