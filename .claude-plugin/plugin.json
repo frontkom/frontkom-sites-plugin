@@ -1,7 +1,7 @@
 {
   "name": "frontkom-sites",
   "displayName": "Frontkom Sites",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Create, edit, preview, publish, unpublish, and restore pages, and manage redirects, on your Frontkom Sites websites.",
   "author": {
     "name": "Frontkom",
@@ -11,7 +11,7 @@
   "repository": "https://github.com/frontkom/frontkom-sites-plugin",
   "license": "MIT",
   "keywords": ["website", "pages", "editing", "publishing", "redirects"],
-  "icon": "./assets/icon.svg",
+  "icon": "./assets/icon.png",
   "documentationUrl": "https://sites.frontkom.io/about",
   "supportUrl": "https://sites.frontkom.io/about/support",
   "privacyPolicyUrl": "https://sites.frontkom.io/about/privacy",

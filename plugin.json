@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "frontkom-sites",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Create, edit, preview, publish, unpublish, and restore pages, and manage redirects, on your Frontkom Sites websites.",
   "author": {
     "name": "Frontkom",
@@ -44,8 +44,8 @@
         ],
         "brandColor": "#E2001A",
         "brandColorDark": "#FF6879",
-        "composerIcon": "./assets/icon.svg",
-        "logo": "./assets/icon.svg"
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
       },
       "review": {
         "test_cases": {
