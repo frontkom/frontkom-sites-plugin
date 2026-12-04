@@ -7,7 +7,7 @@ Claude and for ChatGPT/Codex. The server itself is hosted at
 | File | Read by |
 | --- | --- |
 | `.claude-plugin/plugin.json`, `.mcp.json` | Claude |
-| `plugin.json`, `mcp.json` | ChatGPT / Codex (agent-plugins.org) |
+| `plugin.json` | ChatGPT / Codex (agent-plugins.org); `mcp.json` is generated when packaging |
 
 Both point at the same MCP endpoint, which authenticates with OAuth
 (dynamic client registration, scope `frontkom:sites`). You need a Frontkom Sites
