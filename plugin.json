@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "frontkom-sites",
-  "version": "1.1.1",
-  "description": "Create, edit, preview, publish, unpublish, and restore pages, and manage redirects, on your Frontkom Sites websites.",
+  "version": "1.1.2",
+  "description": "Create, edit, preview, publish, unpublish, and restore pages, and manage redirects, on your Frontkom Sites websites. Page content is written by Google's Gemini models, or OpenAI's GPT models where a site is set to use them.",
   "author": {
     "name": "Frontkom",
     "url": "https://frontkom.com"
@@ -22,7 +22,7 @@
       "interface": {
         "displayName": "Frontkom Sites",
         "shortDescription": "Edit and publish your website",
-        "longDescription": "Manage your Frontkom Sites websites from ChatGPT and Codex. Find your sites and pages, read page content, create a page, describe an edit, and open an authenticated preview. Publish when you explicitly request it, take a page offline again, or restore earlier content as a new draft. Manage the site’s redirects: list them, check proposed changes for errors, loops and chains before saving, and save them when you ask. Edits preserve version history and do not publish automatically. Unpublishing keeps every version, so a page can be published again. Saved redirects take effect immediately, and a published page always wins over a redirect on the same path.\n\nRequires a Frontkom Sites account with access to a site. The connection can access only your active organization memberships. Preview links require signing in to Frontkom Sites. Publication requires a configured site hostname and a successful accessibility check in the Frontkom Sites web editor; open the returned editor link to run the check. AI generation can make mistakes; review content before publication. Account administration, subscription purchases, and a server-side accessibility audit tool are not available through this connection. The returned render URL serves published content through Frontkom Sites even before custom-domain DNS is connected.",
+        "longDescription": "Manage your Frontkom Sites websites from ChatGPT and Codex. Find your sites and pages, read page content, create a page, describe an edit, and open an authenticated preview. Publish when you explicitly request it, take a page offline again, or restore earlier content as a new draft. Manage the site’s redirects: list them, check proposed changes for errors, loops and chains before saving, and save them when you ask. Edits preserve version history and do not publish automatically. Unpublishing keeps every version, so a page can be published again. Saved redirects take effect immediately, and a published page always wins over a redirect on the same path.\n\nRequires a Frontkom Sites account with access to a site. The connection can access only your active organization memberships. Preview links require signing in to Frontkom Sites. Publication requires a configured site hostname and a successful accessibility check in the Frontkom Sites web editor; open the returned editor link to run the check. Your request and the page content are sent to another AI model, which writes the new content: Google's Gemini, or OpenAI's GPT where a site is set to use it. AI generation can make mistakes; review content before publication. Account administration, subscription purchases, and a server-side accessibility audit tool are not available through this connection. The returned render URL serves published content through Frontkom Sites even before custom-domain DNS is connected.",
         "developerName": "Frontkom",
         "category": "Productivity",
         "capabilities": [

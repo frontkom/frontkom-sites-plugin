@@ -30,6 +30,13 @@ authenticated preview, publish, take a page offline again, and restore an earlie
 version as a new draft. List, check and save the site's redirects.
 Edits keep version history and never publish on their own.
 
+## AI model
+
+Page edits and new pages are written by another AI model, not by the assistant
+you talk to: Frontkom Sites sends your request and the page content to Google's
+Gemini models, or to OpenAI's GPT models where a site is set to use them.
+Review content before you publish it.
+
 ## Packaging and submission
 
 `scripts/package-plugin.mjs` and `docs/plugin/submission.md` in the private
