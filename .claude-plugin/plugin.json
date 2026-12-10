@@ -1,8 +1,8 @@
 {
   "name": "frontkom-sites",
   "displayName": "Frontkom Sites",
-  "version": "1.1.4",
-  "description": "Create, edit, preview, publish, unpublish, and restore pages, and manage redirects, on your Frontkom Sites websites. Page content is written by Google's Gemini models, or OpenAI's GPT models where a site is set to use them.",
+  "version": "1.2.0",
+  "description": "Create, edit, preview, publish, unpublish, and restore pages, update their SEO metadata, and manage redirects, on your Frontkom Sites websites. Page content is written by Google's Gemini models, or OpenAI's GPT models where a site is set to use them.",
   "author": {
     "name": "Frontkom",
     "url": "https://frontkom.com"
@@ -10,7 +10,7 @@
   "homepage": "https://sites.frontkom.io/about",
   "repository": "https://github.com/frontkom/frontkom-sites-plugin",
   "license": "MIT",
-  "keywords": ["website", "pages", "editing", "publishing", "redirects"],
+  "keywords": ["website", "pages", "editing", "publishing", "redirects", "seo"],
   "documentationUrl": "https://sites.frontkom.io/about",
   "supportUrl": "https://sites.frontkom.io/about/support",
   "privacyPolicyUrl": "https://sites.frontkom.io/about/privacy",
