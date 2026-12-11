@@ -1,6 +1,6 @@
 # Frontkom Sites
 
-Manage your Frontkom Sites websites from Claude. Find your sites and pages, read
+Manage your Frontkom Sites websites from your AI assistant. Find your sites and pages, read
 page content, create a page, describe an edit, open a preview, publish, take a
 page offline again, and restore an earlier version as a new draft. List, check
 and save the site's redirects. Edits keep version history and never publish on
